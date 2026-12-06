@@ -11,7 +11,7 @@
 </head>
 <body>
 <header class="nav"><div class="wrap">
-  <a class="brand" href="index.html"><img src="assets/wvm-app-icon.png" alt="" width="32" height="32"><span>Workflow Video Master</span></a>
+  <a class="brand" href="index.html" aria-label="Workflow Video Master"><img src="assets/wvm-app-icon.png" alt="" width="32" height="32"><span>Workflow Video Master</span></a>
   <nav><a href="#how">How it works</a><a href="#features">Features</a><a href="#why">Why WVM</a><a href="privacy.html">Privacy</a></nav>
   <div class="lang" role="group" aria-label="Language"><span>EN</span><a href="es/index.html" hreflang="es" lang="es">ES</a></div>
   <a class="btn btn-gold" href="#invite">Request an invite</a>
@@ -28,9 +28,9 @@
   </div>
   <div class="stage" role="img" aria-label="Workflow Video Master on a Mac, with three shorts it produced">
     <div class="window"><img src="assets/img/app-create-en.png" alt="The Create screen in Workflow Video Master"></div>
-    <div class="phone ph1"><img src="assets/img/st-podcast.jpg" alt=""><span class="cap c1">The one question<br>every guest dodges</span><div class="meta"><span>TikTok</span><span>0:45</span></div></div>
-    <div class="phone ph2"><img src="assets/img/v-cocina.jpg" alt=""><span class="cap c2">RECIPE Nº 14<b>The sofrito nobody explains</b></span><div class="meta"><span>Instagram</span><span>0:58</span></div></div>
-    <div class="phone ph3"><img src="assets/img/st-running.jpg" alt=""><span class="cap c3">From couch to<br><em>5K in 30 days</em></span><div class="meta"><span>YouTube</span><span>0:31</span></div></div>
+    <div class="phone ph1"><img src="assets/img/st-podcast.jpg" alt=""><span class="cap c1">The one question<br>every guest dodges</span><div class="meta"><span>TikTok</span></div></div>
+    <div class="phone ph2"><img src="assets/img/v-cocina.jpg" alt=""><span class="cap c2">RECIPE Nº 14<b>The sofrito nobody explains</b></span><div class="meta"><span>Instagram</span></div></div>
+    <div class="phone ph3"><img src="assets/img/st-running.jpg" alt=""><span class="cap c3">From couch to<br><em>5K in 30 days</em></span><div class="meta"><span>YouTube</span></div></div>
     <div class="chip chip-a"><span class="dot">▶</span><div><b>Shorts ready</b><small>from one recording</small></div></div>
     <div class="chip chip-b"><span class="dot">✓</span><div><b>Waiting for your yes</b><small>Tue 13:00 · TikTok · Instagram</small></div></div>
   </div>
@@ -93,7 +93,7 @@
   <div class="copy">
     <h2>Get your invite.</h2>
     <p class="sub">We are opening Workflow Video Master to creators in small groups. Leave your email and we will send your access.</p>
-    <form class="join" id="join" action="mailto:neloracorp@gmail.com?subject=Invite%20request" method="get"><input type="email" name="email" placeholder="you@email.com" aria-label="Email address" required><button class="btn btn-gold" type="submit">Request an invite</button></form>
+    <form class="join" id="join" action="mailto:neloracorp@gmail.com" method="get"><input type="hidden" name="subject" value="Invite request"><input type="email" name="email" placeholder="you@email.com" aria-label="Email address" required><button class="btn btn-gold" type="submit">Request an invite</button></form>
     <p class="mailline">Or write to us at <a href="mailto:neloracorp@gmail.com?subject=Invite%20request">neloracorp@gmail.com</a></p>
     <p class="fine">We only use your email to send your invitation. See our <a href="privacy.html">Privacy Policy</a>.</p>
   </div>
@@ -108,7 +108,7 @@ document.getElementById("join").addEventListener("submit", function (e) {
 });
 </script>
 <footer><div class="wrap">
-  <a class="brand" href="index.html"><img src="assets/wvm-app-icon.png" alt="" width="32" height="32"><span>Workflow Video Master</span></a>
+  <a class="brand" href="index.html" aria-label="Workflow Video Master"><img src="assets/wvm-app-icon.png" alt="" width="32" height="32"><span>Workflow Video Master</span></a>
   <span>© 2026</span>
   <nav><a href="about.html">About</a><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
 </div><p class="credits">Some photos from Pexels, used under the Pexels License (Andrea Piacquadio and others).</p></footer>

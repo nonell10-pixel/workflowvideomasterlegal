@@ -11,7 +11,7 @@
 </head>
 <body>
 <header class="nav"><div class="wrap">
-  <a class="brand" href="index.html"><img src="../assets/wvm-app-icon.png" alt="" width="32" height="32"><span>Workflow Video Master</span></a>
+  <a class="brand" href="index.html" aria-label="Workflow Video Master"><img src="../assets/wvm-app-icon.png" alt="" width="32" height="32"><span>Workflow Video Master</span></a>
   <nav><a href="#how">Cómo funciona</a><a href="#features">Funciones</a><a href="#why">Por qué WVM</a><a href="privacy.html">Privacidad</a></nav>
   <div class="lang" role="group" aria-label="Idioma"><a href="../index.html" hreflang="en" lang="en">EN</a><span>ES</span></div>
   <a class="btn btn-gold" href="#invite">Solicitar invitación</a>
@@ -28,9 +28,9 @@
   </div>
   <div class="stage" role="img" aria-label="Workflow Video Master en un Mac, con tres shorts que ha creado">
     <div class="window"><img src="../assets/img/app-create-en.png" alt="La pantalla Crear de Workflow Video Master"></div>
-    <div class="phone ph1"><img src="../assets/img/st-podcast.jpg" alt=""><span class="cap c1">La pregunta que<br>todo invitado esquiva</span><div class="meta"><span>TikTok</span><span>0:45</span></div></div>
-    <div class="phone ph2"><img src="../assets/img/v-cocina.jpg" alt=""><span class="cap c2">RECETA Nº 14<b>El sofrito que nadie explica</b></span><div class="meta"><span>Instagram</span><span>0:58</span></div></div>
-    <div class="phone ph3"><img src="../assets/img/st-running.jpg" alt=""><span class="cap c3">Del sofá a<br><em>5 km en 30 días</em></span><div class="meta"><span>YouTube</span><span>0:31</span></div></div>
+    <div class="phone ph1"><img src="../assets/img/st-podcast.jpg" alt=""><span class="cap c1">La pregunta que<br>todo invitado esquiva</span><div class="meta"><span>TikTok</span></div></div>
+    <div class="phone ph2"><img src="../assets/img/v-cocina.jpg" alt=""><span class="cap c2">RECETA Nº 14<b>El sofrito que nadie explica</b></span><div class="meta"><span>Instagram</span></div></div>
+    <div class="phone ph3"><img src="../assets/img/st-running.jpg" alt=""><span class="cap c3">Del sofá a<br><em>5 km en 30 días</em></span><div class="meta"><span>YouTube</span></div></div>
     <div class="chip chip-a"><span class="dot">▶</span><div><b>Shorts listos</b><small>de una sola grabación</small></div></div>
     <div class="chip chip-b"><span class="dot">✓</span><div><b>Esperando tu sí</b><small>Mar 13:00 · TikTok · Instagram</small></div></div>
   </div>
@@ -93,8 +93,8 @@
   <div class="copy">
     <h2>Consigue tu invitación.</h2>
     <p class="sub">Estamos abriendo Workflow Video Master a creadores en grupos pequeños. Déjanos tu correo y te enviaremos el acceso.</p>
-    <form class="join" id="join" action="mailto:neloracorp@gmail.com?subject=Solicitud%20de%20invitación" method="get"><input type="email" name="email" placeholder="tu@correo.com" aria-label="Correo electrónico" required><button class="btn btn-gold" type="submit">Solicitar invitación</button></form>
-    <p class="mailline">O escríbenos a <a href="mailto:neloracorp@gmail.com?subject=Solicitud%20de%20invitación">neloracorp@gmail.com</a></p>
+    <form class="join" id="join" action="mailto:neloracorp@gmail.com" method="get"><input type="hidden" name="subject" value="Solicitud de invitación"><input type="email" name="email" placeholder="tu@correo.com" aria-label="Correo electrónico" required><button class="btn btn-gold" type="submit">Solicitar invitación</button></form>
+    <p class="mailline">O escríbenos a <a href="mailto:neloracorp@gmail.com?subject=Solicitud%20de%20invitaci%C3%B3n">neloracorp@gmail.com</a></p>
     <p class="fine">Solo usamos tu correo para enviarte la invitación. Consulta nuestra <a href="privacy.html">Política de privacidad</a>.</p>
   </div>
   <div class="pics" aria-hidden="true"><img src="../assets/img/v-gambas.jpg" alt=""><img src="../assets/img/v-pescado.jpg" alt=""><img src="../assets/img/st-viaje.jpg" alt=""><img src="../assets/img/st-belleza.jpg" alt=""></div>
@@ -104,11 +104,11 @@
 document.getElementById("join").addEventListener("submit", function (e) {
   e.preventDefault();
   var email = this.email.value.trim();
-  location.href = "mailto:neloracorp@gmail.com?subject=Solicitud%20de%20invitación&body=" + encodeURIComponent("Me gustaría recibir una invitación a Workflow Video Master. Mi correo: " + email);
+  location.href = "mailto:neloracorp@gmail.com?subject=Solicitud%20de%20invitaci%C3%B3n&body=" + encodeURIComponent("Me gustar\u00eda recibir una invitaci\u00f3n a Workflow Video Master. Mi correo: " + email);
 });
 </script>
 <footer><div class="wrap">
-  <a class="brand" href="index.html"><img src="../assets/wvm-app-icon.png" alt="" width="32" height="32"><span>Workflow Video Master</span></a>
+  <a class="brand" href="index.html" aria-label="Workflow Video Master"><img src="../assets/wvm-app-icon.png" alt="" width="32" height="32"><span>Workflow Video Master</span></a>
   <span>© 2026</span>
   <nav><a href="about.html">Sobre WVM</a><a href="support.html">Soporte</a><a href="privacy.html">Política de privacidad</a><a href="terms.html">Términos del servicio</a></nav>
 </div><p class="credits">Algunas fotos de Pexels, con su licencia (Andrea Piacquadio y otros autores).</p></footer>
