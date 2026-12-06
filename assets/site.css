@@ -211,6 +211,7 @@ footer .credits a{text-decoration:underline;text-underline-offset:2px}
   .window{width:100%;right:0;transform:none}
   .window img{height:300px}
   .phone{width:130px}
+  .c1{font-size:15px}.c2 b{font-size:14px}.c3{font-size:12px;bottom:34px}
   .ph1{left:0;top:200px}.ph2{left:31%;top:230px;width:140px}.ph3{left:auto;right:0;top:205px}
   .chip-a{right:0;top:150px}.chip-b{right:0;top:auto;bottom:0}
   .strip .wrap{flex-wrap:wrap;gap:8px 24px;height:auto;padding:18px 0}
